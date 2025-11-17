@@ -2,7 +2,6 @@
 #devuelva un diccionario con las frecuencias de cada letra en la cadena.
 #Los espacios no deben ser considerados.
 from datetime import time
-from dbm.sqlite3 import error
 from functools import reduce
 
 from UsuarioBanco import UsuarioBanco, transferir_dinero
